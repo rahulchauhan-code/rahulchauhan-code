@@ -189,7 +189,11 @@ developer = RahulChauhan()
 
 ### Contribution Graph
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rahulchauhan-code&bg_color=020617&color=38BDF8&line=0EA5E9&point=FFFFFF&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY"/>
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=rahulchauhan-code&bg_color=020617&color=38BDF8&line=0EA5E9&point=FFFFFF&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY" alt="Rahul's GitHub Contribution Activity"/>
+
+</div>
 
 </div>
 
